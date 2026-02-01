@@ -1,0 +1,6 @@
+numpy<=1.24.3
+Pillow>=10.0.0,<11
+scikit-image>=0.21,<1.0
+opencv-python<4.8
+scikit-learn
+colour-science
