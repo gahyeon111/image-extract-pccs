@@ -3,3 +3,7 @@
 __pycache__/
 requirements-dev.txt
 result/
+segment-anything/
+.vscode/
+models/
+images/

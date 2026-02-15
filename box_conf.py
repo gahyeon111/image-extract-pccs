@@ -257,7 +257,7 @@ def extract_pccs_tone(image_path: str):
 # ============================================================
 
 if __name__ == "__main__":
-    images_dir = Path("./images/banner")
+    images_dir = Path("./result/segment")
     for image_path in sorted(images_dir.iterdir()):
         if not image_path.is_file():
             continue

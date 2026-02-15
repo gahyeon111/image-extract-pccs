@@ -4,3 +4,5 @@ scikit-image>=0.21,<1.0
 opencv-python<4.8
 scikit-learn
 colour-science
+torch>=1.7
+torchvision>=0.8
